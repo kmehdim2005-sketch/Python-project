@@ -1,0 +1,35 @@
+from tkinter import *
+from random import choice
+
+win = Tk()
+
+def start():
+    colors = ['light blue', 'yellow', 'green', 'pink',
+              'dark orange', 'light green']
+    color = choice(colors)
+    win.configure(bg=color)
+
+win.geometry('400x300')
+win.title('Mk Practice 4 python')
+win.resizable(width=True, height=False)
+
+lbl_welcome = Label(
+    win,
+    text=' welcome Mr medi ',
+    bg='cyan',
+    fg='black',
+    font=('arial', 20)
+)
+lbl_welcome.pack()
+
+btn_start = Button(
+    win,
+    text=' start ',
+    font=15,
+    width=10,
+    height=1,
+    command=start
+)
+btn_start.place(x=145, y=190)
+
+win.mainloop()
